@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RideMatch - Log In</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="login.css" />
+  <link rel="icon" type="image/svg+xml" href="logo.svg" />
+</head>
+<body>
+
+  <div class="login-page">
+    <!-- Left side: branding -->
+    <div class="login-left">
+      <div class="login-logo">
+        <img src="logo.svg" alt="RideMatch logo" class="logo-icon" />
+        RideMatch
+      </div>
+      <h1 data-i18n="login_heading">Precision Engineering for your Lifestyle.</h1>
+      <p data-i18n="login_subtext">Join the network of vehicle enthusiasts and find your perfect match today.</p>
+    </div>
+
+    <!-- Right side: form -->
+    <div class="login-right">
+      <div class="login-tabs">
+        <button class="tab-btn active" id="loginTabBtn" data-i18n="tab_login">Log In</button>
+        <button class="tab-btn" id="signupTabBtn" data-i18n="tab_signup">Sign Up</button>
+      </div>
+
+      <!-- LOGIN FORM -->
+      <form id="loginForm" class="auth-form">
+        <h2 data-i18n="welcome_back">Welcome Back</h2>
+
+        <label data-i18n="email_label">Email Address</label>
+        <input type="email" placeholder="name@example.com" required />
+
+        <label data-i18n="password_label">Password</label>
+        <input type="password" placeholder="••••••••" required />
+
+        <button type="submit" class="btn-primary full-width" data-i18n="access_dashboard">Access Dashboard</button>
+      </form>
+
+      <!-- SIGNUP FORM -->
+      <form id="signupForm" class="auth-form hidden">
+        <h2 data-i18n="create_account">Create your account</h2>
+
+        <label data-i18n="name_label">Full Name</label>
+        <input type="text" placeholder="Your name" required />
+
+        <label data-i18n="email_label">Email Address</label>
+        <input type="email" placeholder="name@example.com" required />
+
+        <label data-i18n="password_label">Password</label>
+        <input type="password" placeholder="••••••••" required />
+
+        <div class="form-row">
+          <div class="form-col">
+            <label data-i18n="country_label">Country</label>
+            <select id="countrySelect">
+              <option value="IN">India</option>
+              <option value="US">United States</option>
+              <option value="GB">United Kingdom</option>
+            </select>
+          </div>
+          <div class="form-col">
+            <label data-i18n="language_label">Language</label>
+            <select id="languageSelect">
+              <option value="en">English</option>
+              <option value="hi">Hindi</option>
+              <option value="ta">Tamil</option>
+            </select>
+          </div>
+        </div>
+
+        <button type="submit" class="btn-primary full-width" data-i18n="create_account_btn">Create Account</button>
+      </form>
+
+      <div class="trust-badges">
+        <span data-i18n="secure_entry">🔒 Secure Entry</span>
+        <span data-i18n="verified_listings">✅ Verified Listings</span>
+      </div>
+    </div>
+  </div>
+
+  <script src="translations.js"></script>
+  <script src="script.js"></script>
+  <script src="login.js"></script>
+</body>
+</html>

@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RideMatch - Discover Your Drive</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="quiz.css" />
+  <link rel="icon" type="image/svg+xml" href="logo.svg" />
+</head>
+<body>
+
+  <!-- Navigation -->
+  <header class="navbar">
+    <div class="logo">
+      <img src="logo.svg" alt="RideMatch logo" class="logo-icon" />
+      RideMatch
+    </div>
+    <nav class="nav-links">
+      <a href="home.html" data-i18n="nav_find">Find a Vehicle</a>
+      <a href="index.html#how-it-works" data-i18n="nav_how">How it Works</a>
+      <a href="#" data-i18n="nav_about">About</a>
+    </nav>
+    <div class="nav-right">
+      <a href="login.html" class="btn-text" data-i18n="nav_login">Log In</a>
+      <a href="login.html" class="btn-primary" data-i18n="nav_get_started">Get Started</a>
+    </div>
+  </header>
+
+  <div class="quiz-wrapper">
+    <div class="quiz-card">
+      <div class="quiz-header">
+        <h1 data-i18n="quiz_title">Discover Your Drive</h1>
+        <span id="stepLabel" class="step-label">Step 1 of 4</span>
+      </div>
+
+      <div class="progress-bar">
+        <div class="progress-fill" id="progressFill" style="width: 25%;"></div>
+      </div>
+
+      <!-- Step 1: Budget -->
+      <div class="quiz-step" data-step="1">
+        <h2 data-i18n="q1_title">What's your budget range?</h2>
+        <div class="option-grid">
+          <div class="option-card" data-value="low">
+            <div class="option-icon">💰</div>
+            <div class="option-label" id="budgetLow">Under ₹15,00,000</div>
+          </div>
+          <div class="option-card" data-value="mid">
+            <div class="option-icon">💵</div>
+            <div class="option-label" id="budgetMid">₹15,00,000 - ₹40,00,000</div>
+          </div>
+          <div class="option-card" data-value="high">
+            <div class="option-icon">💎</div>
+            <div class="option-label" id="budgetHigh">₹40,00,000+</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Step 2: Usage -->
+      <div class="quiz-step hidden" data-step="2">
+        <h2 data-i18n="q2_title">What will you mostly use it for?</h2>
+        <div class="option-grid">
+          <div class="option-card" data-value="city">
+            <div class="option-icon">🏙️</div>
+            <div class="option-label" data-i18n="usage_city">City commuting</div>
+          </div>
+          <div class="option-card" data-value="highway">
+            <div class="option-icon">🛣️</div>
+            <div class="option-label" data-i18n="usage_highway">Highway travel</div>
+          </div>
+          <div class="option-card" data-value="offroad">
+            <div class="option-icon">🏞️</div>
+            <div class="option-label" data-i18n="usage_offroad">Off-road / adventure</div>
+          </div>
+          <div class="option-card" data-value="mixed">
+            <div class="option-icon">🔀</div>
+            <div class="option-label" data-i18n="usage_mixed">A mix of everything</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Step 3: Fuel -->
+      <div class="quiz-step hidden" data-step="3">
+        <h2 data-i18n="q3_title">Which fuel type do you prefer?</h2>
+        <div class="option-grid">
+          <div class="option-card" data-value="petrol">
+            <div class="option-icon">⛽</div>
+            <div class="option-label" data-i18n="fuel_petrol">Petrol</div>
+          </div>
+          <div class="option-card" data-value="electric">
+            <div class="option-icon">🔋</div>
+            <div class="option-label" data-i18n="fuel_electric">Electric</div>
+          </div>
+          <div class="option-card" data-value="hybrid">
+            <div class="option-icon">🍃</div>
+            <div class="option-label" data-i18n="fuel_hybrid">Hybrid</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Step 4: Priority -->
+      <div class="quiz-step hidden" data-step="4">
+        <h2 data-i18n="q4_title">What matters most to you?</h2>
+        <div class="option-grid">
+          <div class="option-card" data-value="mileage">
+            <div class="option-icon">📊</div>
+            <div class="option-label" data-i18n="priority_mileage">Mileage / efficiency</div>
+          </div>
+          <div class="option-card" data-value="performance">
+            <div class="option-icon">🏎️</div>
+            <div class="option-label" data-i18n="priority_performance">Performance / speed</div>
+          </div>
+          <div class="option-card" data-value="comfort">
+            <div class="option-icon">🛋️</div>
+            <div class="option-label" data-i18n="priority_comfort">Comfort</div>
+          </div>
+          <div class="option-card" data-value="family">
+            <div class="option-icon">👨‍👩‍👧</div>
+            <div class="option-label" data-i18n="priority_family">Family friendly</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="quiz-nav">
+        <button id="backBtn" class="btn-outline-dark" data-i18n="back_btn">← Back</button>
+        <button id="nextBtn" class="btn-primary" data-i18n="next_btn">Next Step →</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="translations.js"></script>
+  <script src="script.js"></script>
+  <script src="quiz.js"></script>
+</body>
+</html>

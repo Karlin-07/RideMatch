@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RideMatch - Your Matches</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="results.css" />
+  <link rel="icon" type="image/svg+xml" href="logo.svg" />
+</head>
+<body>
+
+  <!-- Navigation -->
+  <header class="navbar">
+    <div class="logo">
+      <img src="logo.svg" alt="RideMatch logo" class="logo-icon" />
+      RideMatch
+    </div>
+    <nav class="nav-links">
+      <a href="home.html" data-i18n="nav_find">Find a Vehicle</a>
+      <a href="index.html#how-it-works" data-i18n="nav_how">How it Works</a>
+      <a href="#" data-i18n="nav_about">About</a>
+    </nav>
+    <div class="nav-right">
+      <a href="login.html" class="btn-text" data-i18n="nav_login">Log In</a>
+      <a href="login.html" class="btn-primary" data-i18n="nav_get_started">Get Started</a>
+    </div>
+  </header>
+
+  <div class="results-wrapper">
+
+    <div class="results-header">
+      <span class="badge" data-i18n="matches_found">✨ Matches Found</span>
+      <h1 data-i18n="results_title">Your Top Matches are In!</h1>
+      <p data-i18n="results_subtitle">Based on your answers, we've hand-picked these options just for you.</p>
+    </div>
+
+    <!-- Loading state -->
+    <div id="loadingState" class="loading-state">
+      <p data-i18n="loading_text">Finding your perfect matches with AI...</p>
+    </div>
+
+    <!-- Results cards (filled by JS) -->
+    <div id="resultsGrid" class="results-grid hidden"></div>
+
+    <!-- Error state -->
+    <div id="errorState" class="error-state hidden">
+      <p data-i18n="error_text">Something went wrong generating your matches. Please try again.</p>
+      <button id="retryBtn" class="btn-primary" data-i18n="retry_btn">Try Again</button>
+    </div>
+
+    <!-- Retake quiz -->
+    <div class="retake-section">
+      <h2 data-i18n="not_quite">Not quite what you were looking for?</h2>
+      <p data-i18n="adjust_filters">We can refine your results by adjusting your preferences.</p>
+      <a href="quiz.html" class="btn-outline-light" data-i18n="retake_quiz">↻ Retake Quiz</a>
+    </div>
+  </div>
+
+  <!-- Puter.js - free AI, no API key needed -->
+  <script src="https://js.puter.com/v2/"></script>
+  <script src="translations.js"></script>
+  <script src="script.js"></script>
+  <script src="results.js"></script>
+</body>
+</html>
